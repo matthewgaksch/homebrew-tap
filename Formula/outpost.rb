@@ -1,9 +1,9 @@
 class Outpost < Formula
   desc "Installer for the Gaksch Outpost Docker game server panel"
   homepage "https://outpost.gaksch.net/"
-  url "https://outpost.gaksch.net/install.sh"
+  url "https://raw.githubusercontent.com/matthewgaksch/homebrew-tap/b1dda1567763368554c6fe9ebc00bc377a8128dc/bin/outpost-setup"
   version "1.0.0-preview.3cbd51a"
-  sha256 "4c47bc28736f50b5c98ee1b339c3030fed92f406814454f76b6e77a752410b9f"
+  sha256 "50a9e6c41245b2957927790fa0c9fd01881e32c44358828d43d6ac527d354c8e"
   license "Apache-2.0"
 
   livecheck do
@@ -11,7 +11,7 @@ class Outpost < Formula
   end
 
   def install
-    bin.install "install.sh" => "outpost-setup"
+    bin.install "outpost-setup"
   end
 
   def caveats
