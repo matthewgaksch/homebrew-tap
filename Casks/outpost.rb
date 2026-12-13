@@ -2,10 +2,10 @@ cask "outpost" do
   arch arm: "arm64", intel: "amd64"
 
   version "1.0.0-rc.2"
-  sha256 arm:          "1059d76f7229464bf59ff6c09a8aeac17301862f0da1f0edd4fd764c3d6b92d8",
-         intel:        "6e9f8bebcdde45b0c7efe27c56e4002c8a6fc359c4260806c3d746ae3492eeff",
-         arm64_linux:  "1059d76f7229464bf59ff6c09a8aeac17301862f0da1f0edd4fd764c3d6b92d8",
-         x86_64_linux: "6e9f8bebcdde45b0c7efe27c56e4002c8a6fc359c4260806c3d746ae3492eeff"
+  sha256 arm:          "21ab45bf75158f0a7157f03596a026ee944a4170df8e98f554029b717ed1236e",
+         intel:        "ab23a4a759cb21aa27e5f751d114049bcd585781d39e366fae3d847a90e6d8e3",
+         arm64_linux:  "21ab45bf75158f0a7157f03596a026ee944a4170df8e98f554029b717ed1236e",
+         x86_64_linux: "ab23a4a759cb21aa27e5f751d114049bcd585781d39e366fae3d847a90e6d8e3"
 
   url "https://outpost.gaksch.net/downloads/outpost-homebrew-#{version}-#{arch}.tar.gz"
   name "Gaksch Outpost"
